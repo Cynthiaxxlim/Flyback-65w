@@ -1,6 +1,4 @@
-# Flyback-65w
-65 W 准谐振反激（QR Flyback）开关电源
-# 65W Quasi-Resonant (QR) Flyback AC-DC Power Supply
+# 65W Quasi-Resonant (QR) Flyback AC-DC Power Supply 65 W 准谐振反激（QR Flyback）开关电源
 
 ![Status](https://img.shields.io/badge/Status-Preliminary_Review_(Rev_0.1)-orange)
 ![Tool](https://img.shields.io/badge/EDA-KiCad-blue)
